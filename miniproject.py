@@ -129,7 +129,7 @@ def main() :
             update_baller(list_baller)
         if choice == "4" :
             remove_baller(list_baller)
-        if choice == "7" :
+        if choice == "8" :
             print("thoát chương trình")
             break
             
